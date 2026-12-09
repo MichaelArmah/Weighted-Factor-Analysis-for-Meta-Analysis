@@ -16,4 +16,8 @@ Contains R scripts for the developed unsupervised learning functions.
 - MetaFAMD function
 - MetaMFA function
 
+## References
 
+McLouth, Laurie E., C. Graham Ford, James E. Pustejovsky, Crystal L. Park, Allen C. Sherman, Kelly Trevino, and John M. Salsman. 2021. “A Systematic Review and Meta‐analysis of Effects of Psychosocial Interventions on Spiritual Well‐being in Adults with Cancer.” Psycho-Oncology 30 (2): 147–58. https://doi.org/10.1002/pon.5562.
+
+Lê, S., Josse, J., & Husson, F. (2008). *FactoMineR: An R package for multivariate analysis*. Journal of Statistical Software, 25(1), 1–18. https://doi.org/10.18637/jss.v025.i01  
