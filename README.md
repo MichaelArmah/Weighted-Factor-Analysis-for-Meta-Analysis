@@ -4,7 +4,7 @@ Supplementary code for the paper "Weighted Factor Analysis in Meta-Analysis: Cir
 
 ## Table of Contents
 
-### Data Folder
+### Data
 Contains an RDS file containing the McLouth data referenced in the "Weighted Factor Analysis in Meta-Analysis: Circumventing the Curse of Dimensionality in Meta-Regression" paper
 
 - The McLouth data set
